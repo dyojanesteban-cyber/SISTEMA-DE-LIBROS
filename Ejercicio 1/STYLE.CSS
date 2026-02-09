@@ -12,7 +12,6 @@ div {
     height: 100%;
 }
 
-/* Posiciones */
 .superior {
     top: 8%;
 }
@@ -32,7 +31,6 @@ div {
     right: 8%;
 }
 
-/* Cuadros internos */
 .interior {
     width: 40%;
     height: 40%;
@@ -75,7 +73,6 @@ div {
     background-image: url("img\ 4.jpg");
 }
 
-/* Fondo principal */
 #id1 {
     background-color: rgb(134, 163, 81);
 }
