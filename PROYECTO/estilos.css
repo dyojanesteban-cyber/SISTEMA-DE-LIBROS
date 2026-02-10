@@ -1,0 +1,85 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    display: flex;
+}
+
+aside {
+    width: 220px;
+    background: #f0f0f0;
+    padding: 20px;
+    height: 100vh;
+}
+
+aside button {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+main {
+    padding: 30px;
+    width: 100%;
+}
+
+section {
+    display: none;
+}
+
+section.activo {
+    display: block;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #000;
+    padding: 8px;
+    text-align: center;
+}
+
+.barra-progreso {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.paso {
+    flex: 1;
+    border: 1px solid #000;
+    padding: 8px;
+    text-align: center;
+}
+
+.libro {
+    display: flex;
+    gap: 20px;
+}
+
+.imagen {
+    width: 120px;
+    height: 160px;
+    border: 1px solid #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.calendario {
+    width: 300px;
+    height: 200px;
+    border: 1px solid #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.principal {
+    padding: 10px 20px;
+    margin-top: 10px;
+}
