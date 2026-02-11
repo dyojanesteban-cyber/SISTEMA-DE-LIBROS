@@ -41,16 +41,23 @@
     </table>   
             </section>
         </main>
-        <section id="estado">
-    <h2>Estado de mi préstamo</h2>
+        <div class="barra-progreso">
+    <div class="paso" id="p1">Solicitud recibida</div>
+    <div class="paso" id="p2">Libro reservado</div>
+    <div class="paso" id="p3">Listo para recoger</div>
+    <div class="paso" id="p4">En préstamo</div>
+    <div class="paso" id="p5">Devuelto</div>
+</div>
 
-    <div class="barra-progreso">
-        <div class="paso">Solicitud recibida</div>
-        <div class="paso">Libro reservado</div>
-        <div class="paso">Listo para recoger</div>
-        <div class="paso">En préstamo</div>
-        <div class="paso">Devuelto</div>
-    </div>
+<button class="principal" onclick="avanzarEstado()">Avanzar estado</button>
+
+<br><br>
+<input type="file" id="comprobante">
+<button class="principal" onclick="subirComprobante()">Subir comprobante</button>
+
+<h3>Historial de préstamos</h3>
+<ul id="historial"></ul>
+<p id="mensajeComprobante"></p>
 
     <h3>Detalle del libro</h3>
     <div class="libro">
@@ -71,11 +78,11 @@
     <button class="principal">Marcar como devuelto</button>
 </section>
 
-<section id="agenda">
-    <h2>Selecciona la fecha de entrega</h2>
-    <div class="calendario">📅 Calendario</div>
-    <button class="principal">Confirmar fecha</button>
-        ></section>
+<section i<input type="date" id="fechaEntrega">
+<br><br>
+<button class="principal" onclick="confirmarFecha()">Confirmar fecha</button>
+
+<p id="mensajeFecha"></p>
 <script src="script.js"></script>        
 </body>
 </html>

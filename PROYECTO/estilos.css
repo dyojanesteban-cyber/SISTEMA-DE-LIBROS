@@ -83,3 +83,8 @@ th, td {
     padding: 10px 20px;
     margin-top: 10px;
 }
+
+.paso.activo {
+    background: #cce5ff;
+    font-weight: bold;
+}
