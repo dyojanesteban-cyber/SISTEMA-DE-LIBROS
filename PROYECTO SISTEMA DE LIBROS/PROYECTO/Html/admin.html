@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Administrador - Sistema de Libros</title>
+
+<link rel="stylesheet" href="admin.css">
+
+</head>
+
+
+<body>
+
+<aside>
+
+<h2>Administrador</h2>
+
+<button onclick="mostrar('inicio')">Inicio</button>
+
+<button onclick="mostrar('libros')">Gestionar Libros</button>
+
+<button onclick="mostrar('usuarios')">Usuarios</button>
+
+<button onclick="cerrarSesion()">Cerrar sesión</button>
+
+</aside>
+
+<main>
+
+
+<section id="inicio">
+
+<h1>Bienvenido Administrador</h1>
+
+<p>Desde aquí puedes gestionar el sistema</p>
+
+</section>
+
+
+
+<section id="libros" class="oculto">
+
+<h2>Agregar Libro</h2>
+
+<input type="text" placeholder="Nombre del libro">
+
+<br><br>
+
+<button>Guardar libro</button>
+
+</section>
+
+
+
+<section id="usuarios" class="oculto">
+
+<h2>Lista de usuarios</h2>
+
+<p>Aquí aparecerán los usuarios</p>
+
+</section>
+
+
+</main>
+
+
+
+<script>
+
+function salir(){
+
+window.location.href="index3.html";
+
+}
+
+
+function mostrar(seccion){
+
+document.getElementById("inicio").style.display="none";
+
+document.getElementById("libros").style.display="none";
+
+document.getElementById("usuarios").style.display="none";
+
+document.getElementById(seccion).style.display="block";
+
+}
+
+</script>
+
+
+</body>
+
+<script src="script.js"></script>
+<script src="script2.js"></script>
+<script src="script3.js"></script>
+</html>

@@ -1,37 +1,36 @@
-body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    display: flex;
-}
-
-aside {
-    width: 220px;
-    background: #f0f0f0;
-    padding: 20px;
-    height: 100vh;
-}
-
-aside button {
-    width: 100%;
-    margin-bottom: 10px;
-    padding: 10px;
-    cursor: pointer;
-}
-
-main {
-    padding: 30px;
-    width: 100%;
-}
-
-section {
-    display: none;
-}
-
-section.activo {
-    display: block;
-}
-
-table {
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            body  {
+     font-family: Arial, sans-serif;
+     margin: 0;
+     display: flex;
+} 
+ 
+aside  {
+    w idth: 220px;
+     background: #f0f0f0;
+     padding: 20px;
+     height: 100vh;
+} 
+ 
+aside  button {
+    w idth: 100%;
+     margin-bottom: 10px;
+     padding: 10px;
+     cursor: pointer;
+} 
+ 
+main  {
+     padding: 30px;
+     width: 100%;
+} 
+ 
+sec tion {
+     display: none;
+} 
+ 
+sec tion.activo {
+     display: block;
+} 
+    
     width: 100%;
     border-collapse: collapse;
 }

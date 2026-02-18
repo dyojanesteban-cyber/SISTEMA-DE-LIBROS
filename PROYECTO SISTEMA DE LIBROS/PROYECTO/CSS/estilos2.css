@@ -1,0 +1,305 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    display: flex;
+    background-color: #f4f1ea;
+}
+
+
+
+#login {
+
+    background-image: url("https://images.unsplash.com/photo-1512820790803-83ca734da794");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#login::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.6);
+
+}
+
+#login {
+
+    position: relative;
+}
+
+#login form,
+#login .contenedor-login {
+
+    background: rgba(255,255,255,0.1);
+
+    backdrop-filter: blur(10px);
+
+    padding: 40px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+
+    text-align: center;
+
+    color: rgb(255, 255, 255);
+}
+
+
+#login h2 {
+    color: white;
+
+    margin-bottom: 20px;
+
+    font-size: 28px;
+}
+
+
+#login input,
+#login select {
+
+    width: 280px;
+
+    padding: 12px;
+
+    margin: 10px 0;
+
+    border-radius: 8px;
+
+    border: none;
+
+    outline: none;
+}
+
+
+
+#login button {
+
+    width: 280px;
+
+    padding: 12px;
+
+    margin-top: 15px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #6b4f2a;
+
+    color: rgb(207, 184, 106);
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+#login button:hover {
+
+    background: #ffffff;
+
+    transform: scale(1.05);
+}
+
+.contenedor-login {
+
+    display: flex;
+    flex-direction: column; /* 👈 ESTO LO HACE VERTICAL */
+
+    width: 300px;
+}
+
+
+aside {
+
+    width: 240px;
+    background: #4a351a;
+    color: white;
+    height: 100vh;
+    padding: 20px;
+
+    box-shadow: 3px 0 10px rgba(0,0,0,0.3);
+}
+
+aside h2 {
+
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+aside button {
+
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #6b4f2a;
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+aside button:hover {
+
+    background: #8b6a3c;
+}
+
+
+main {
+
+    flex: 1;
+    padding: 30px;
+    background: #f4f1ea;
+}
+
+
+h2, h3 {
+
+    color: #4a351a;
+}
+
+main table,
+.libro,
+ul {
+
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+    margin-bottom: 20px;
+}
+
+
+table {
+
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+
+    background: #6b4f2a;
+    color: white;
+}
+
+td {
+
+    padding: 10px;
+}
+
+
+.barra-proeprogreso {
+
+    margin-top: 20px;
+}
+
+.paso {
+
+    background: #ddd;
+    border-radius: 5px;
+}
+
+.paso.activo {
+
+    background: #6b8e23;
+    color: white;
+}
+
+
+
+.principal {
+
+    background: #6b4f2a;
+    color: white;
+
+    border: none;
+
+    padding: 12px 20px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+}
+
+.principal:hover {
+
+    background: #4a351a;
+}
+
+
+.libro {
+
+    display: flex;
+    gap: 20px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.imagen {
+
+    width: 120px;
+    height: 160px;
+    border-radius: 5px;
+    background-color: #e6dccd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+ul {
+
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+
+input[type="file"] {
+
+    padding: 10px;
+}
+
+
+
+input[type="date"] {
+
+    padding: 10px;
+}
+
+
+::-webkit-scrollbar {
+
+    width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+
+    background: #6b4f2a;
+}
+

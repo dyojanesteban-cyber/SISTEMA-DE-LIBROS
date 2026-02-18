@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=-, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <section id="login" class="activo">
+    <h2>Iniciar sesión</h2>
+
+    <label>Usuario:</label><br>
+    <input type="text" id="usuario"><br><br>
+
+    <label>Rol:</label><br>
+    <select id="rol">
+        <option value="usuario">Usuario</option>
+        <option value="administrador">Administrador</option>
+    </select><br><br>
+
+    <button onclick="login()">Ingresar</button>
+</section>
+    <aside id="menu" style="display:none;">
+
+        <main>
+              <h2>Panel Administrativo</h2>
+    <table>
+        <tr>
+            <th>Usuario</th>
+            <th>Libro</th>
+            <th>Estado</th>
+            <th>Acción</th>
+        </tr>
+        <tr>
+            <td>Ana López</td>
+            <td>El Quijote</td>
+            <td>Activo</td>
+            <td><button>Ver</button></td>
+        </tr>
+    </table>   
+            </section>
+        </main>
+        <div class="barra-progreso">
+    <div class="paso" id="p1">Solicitud recibida</div>
+    <div class="paso" id="p2">Libro reservado</div>
+    <div class="paso" id="p3">Listo para recoger</div>
+    <div class="paso" id="p4">En préstamo</div>
+    <div class="paso" id="p5">Devuelto</div>
+</div>
+
+<button class="principal" onclick="avanzarEstado()">Avanzar estado</button>
+
+<br><br>
+<input type="file" id="comprobante">
+<button class="principal" onclick="subirComprobante()">Subir comprobante</button>
+
+<h3>Historial de préstamos</h3>
+<ul id="historial"></ul>
+<p id="mensajeComprobante"></p>
+
+    <h3>Detalle del libro</h3>
+    <div class="libro">
+        <div class="imagen">Imagen</div>
+        <div>
+            <p><strong>Título:</strong> ____</p>
+            <p><strong>Autor:</strong> ____</p>
+            <p><strong>Código:</strong> ____</p>
+        </div>
+    </div>
+
+    <h3>Información del préstamo</h3>
+    <p>Fecha de solicitud: ____</p>
+    <p>Fecha de disponibilidad: ____</p>
+    <p>Fecha límite de devolución: ____</p>
+
+    <button class="principal">Subir comprobante de devolución</button>
+    <button class="principal">Marcar como devuelto</button>
+</section>
+
+<section i<input type="date" id="fechaEntrega">
+<br><br>
+<button class="principal" onclick="confirmarFecha()">Confirmar fecha</button>
+
+<p id="mensajeFecha"></p>
+
+<script src="script.js"></script>  
+</body>
+</html>
